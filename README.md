@@ -1,16 +1,29 @@
-## Hi there 👋
+<p align="center">
+  <img src="banner.png" width="100%" alt="banner"/>
+</p>
 
-<!--
-**myszek123pl/myszek123pl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### about
 
-Here are some ideas to get you started:
+21-year-old software engineer, systems builder & ml enthusiast. building high-performance systems, visual ai tooling, and developer infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 [zihho.xyz](https://zihho.xyz) • 💬 discord: `chasee999` • 📍 Poland
+
+---
+
+### core skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,cpp,rust,c,go,js,svelte,fastapi,docker,git,sqlite" />
+</p>
+
+- **languages:** python • c++ • rust • go • c • javascript • typescript • sql
+- **ml & systems:** PyTorch • ONNX • CUDA • pybind11 • MLX • Continuous Batching
+- **backend:** FastAPI • Node.js • Express • REST APIs • RPC
+- **databases:** SQLite • PostgreSQL • Redis
+- **tools:** Git • Docker • Linux • Apple Silicon / Metal • Vite • Electron
+
+---
+
+<p align="center">
+  <img src="https://readme-activity-graph.vercel.app/graph?username=myszek123pl&custom_title=zihho%20the%20coder's%20Contribution%20Graph&bg_color=0d1117&color=58a6ff&title_color=58a6ff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true" width="100%"/>
+</p>
